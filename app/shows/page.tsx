@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 const shows = [
   {
-    key: 'FRI 1.9.27',
+    key: 'SAT 1.9.27',
     location: 'Radius Claus festival - Fort Collins, CO',
     with: 'Tons of bands!',
     link: 'https://www.radiusclaus.com/'
